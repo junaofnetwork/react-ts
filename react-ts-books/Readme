@@ -1,0 +1,125 @@
+# 📚 React TypeScript Book Catalog
+
+Um catálogo de livros desenvolvido em **React + TypeScript + Vite**, com integração ao **CRUDCRUD** para salvar, listar e remover livros. O projeto foi criado para estudos e prática de CRUD no frontend.
+
+---
+
+## 🚀 Tecnologias Utilizadas
+
+* **React 18**
+* **TypeScript**
+* **Vite**
+* **Axios**
+* **CRUDCRUD API**
+* **CSS**
+
+---
+
+## 📌 Funcionalidades
+
+* ➕ Adicionar livro (título, autor, status)
+* 📄 Listar todos os livros cadastrados
+* ❌ Remover livro
+* 🔄 Atualização automática da lista
+* 🔍 Filtro de busca por título (se você pediu isso)
+* 🎨 Layout simples e limpo
+
+---
+
+## 📁 Estrutura do Projeto
+
+```
+src/
+  |-- components/
+  |     |-- BookForm.tsx
+  |     |-- BookItem.tsx
+  |     |-- BookList.tsx
+  |
+  |-- services/
+  |     |-- api.ts
+  |
+  |-- types/
+  |     |-- book.ts
+  |
+  |-- App.tsx
+  |-- main.tsx
+  |-- styles.css
+  |-- vite-env.d.ts
+```
+
+---
+
+## ⚙️ Como Rodar o Projeto
+
+### 1️⃣ Clone este repositório
+
+```
+git clone https://github.com/SEU-USUARIO/SEU-REPO.git
+```
+
+### 2️⃣ Entre na pasta
+
+```
+cd nome-do-projeto
+```
+
+### 3️⃣ Instale as dependências
+
+```
+npm install
+```
+
+### 4️⃣ Rode o servidor de desenvolvimento
+
+```
+npm run dev
+```
+
+O projeto estará disponível em:
+
+```
+http://localhost:5173/
+```
+
+(ou outra porta que o Vite escolher)
+
+---
+
+## 🔗 Configurando a API
+
+Este projeto usa **CRUDCRUD**, que expira a cada 24h.
+
+Edite o arquivo:
+
+```
+src/services/api.ts
+```
+
+E substitua:
+
+```ts
+export const API_URL = "https://crudcrud.com/api/SUA-API/livros";
+```
+
+Por uma API nova gerada no site:
+👉 [https://crudcrud.com/](https://crudcrud.com/)
+
+---
+
+## 🧪 Próximas Funcionalidades (opcional)
+
+* ✏️ Editar livro
+* 🌙 Tema Dark/Light
+* 🔥 Backend real com Node + MongoDB
+
+---
+
+## 🧑‍💻 Autor
+
+Projeto criado por **João Eduardo (Brandenburg Company)** durante seus estudos em desenvolvimento web.
+
+---
+
+## ⭐ Deixe uma estrela
+
+Se gostou do projeto, não esqueça de deixar uma **⭐ no GitHub**!
